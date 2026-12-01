@@ -1,2 +1,1 @@
-# AI-Study-Planner-Agent
-AI Based Intelligent Study Planner using Python and Streamlit
+https://github.com/girikatrinetra86187/AI-Study-Planner-Agent.git
